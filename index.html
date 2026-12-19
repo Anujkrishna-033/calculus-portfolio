@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Anujkrishna Kalal | Calculus Portfolio</title>
+<meta name="claude:search" content="Student portfolio website for a first-year ECE student at KLE Technological University. It has a self introduction, an introduction to calculus, chapter-wise course outcomes with worked examples, 30 MATLAB program slots and a MATLAB Onramp certificate slot. Dark blueprint look with an animated solid of revolution: a glowing wireframe vase spinning around an axis.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a1230;--ink:#e8f0ff;--mut:#8fa3cf;--cy:#3fe0ff;--am:#ffb43b;--ln:#1d2d5c;--pn:#101b42;box-sizing:border-box;color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Bricolage Grotesque',system-ui,sans-serif;
+background-image:linear-gradient(var(--ln) 1px,transparent 1px),linear-gradient(90deg,var(--ln) 1px,transparent 1px);background-size:44px 44px}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:6px 18px;flex-wrap:wrap;padding:12px 5vw;background:#0a1230ee;border-bottom:1px solid var(--ln)}
+nav b{margin-right:auto;color:var(--cy)}nav a{color:var(--mut);text-decoration:none}nav a:hover,a:focus-visible{color:var(--am)}
+section{max-width:1000px;margin:0 auto;padding:70px 5vw}
+h1{font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.02;margin:0 0 14px;font-weight:800}
+h2{font-size:2rem;margin:0 0 6px;color:var(--cy)}h2+p.sub{color:var(--mut);margin:0 0 26px}
+#hero{position:relative;max-width:none;overflow:hidden;min-height:88vh;display:grid;align-content:center;padding:50px max(5vw,calc((100vw - 1000px)/2))}#hero>*{position:relative}#hero p{max-width:560px;color:var(--mut)}
+canvas{position:absolute!important;inset:0;width:100%;height:100%}
+.box{background:var(--pn);border:1px solid var(--ln);padding:20px;border-radius:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.two{display:grid;grid-template-columns:200px 1fr;gap:14px}
+@media(max-width:600px){.two{grid-template-columns:1fr}}
+.k{color:var(--am);font-size:.85rem}.ph{border:2px dashed var(--ln);display:grid;place-items:center;color:var(--mut);text-align:center;padding:20px;border-radius:4px}
+.tag{display:inline-block;border:1px solid var(--cy);color:var(--cy);padding:2px 10px;margin:3px 4px 3px 0;border-radius:99px;font-size:.9rem}
+details{background:var(--pn);border:1px solid var(--ln);margin-bottom:12px;border-radius:4px}
+summary{cursor:pointer;padding:16px 20px;font-weight:600;font-size:1.1rem}summary small{color:var(--am);font-weight:400;margin-left:8px}
+.cs{padding:0 20px 14px}.c{border-top:1px solid var(--ln);padding:12px 0}.c b{color:var(--cy)}.c code{display:block;margin-top:4px;color:var(--am);font:.92rem 'JetBrains Mono',monospace;white-space:normal}
+.ed{border:1px solid var(--ln);border-radius:4px;overflow:hidden;background:#07102a}.ed h4{margin:0;padding:10px 12px;font-size:.98rem}
+.ed button{display:block;background:#16254f;padding:6px 12px;color:var(--mut);font:.8rem 'JetBrains Mono',monospace;cursor:pointer;width:100%;text-align:left;border:0}
+.ed button:hover{color:var(--am)}.ed pre{margin:0;padding:12px;font:.82rem/1.5 'JetBrains Mono',monospace;color:#9fe8ff;overflow-x:auto;display:none}.ed.o pre{display:block}
+.cert{height:320px}footer{text-align:center;color:var(--mut);padding:30px}
+</style></head><body>
+<nav><b>AK</b><a href="#about">About me</a><a href="#intro">Calculus</a><a href="#outcomes">Course outcomes</a><a href="#programs">MATLAB programs</a><a href="#cert">Certificate</a></nav>
+
+<section id="hero"><canvas id="cv" aria-label="Animated curve spinning around an axis to form a solid of revolution"></canvas>
+<h1>Anujkrishna Kalal</h1>
+<p>First-year ECE student at KLE Technological University, learning calculus one curve at a time. This is my 25EMAB101 portfolio.</p>
+</section>
+
+<section id="about"><h2>Self introduction</h2><p class="sub">Who is behind the curves</p>
+<div class="two">
+<div class="ph" style="min-height:220px">Your photo goes here</div>
+<div class="box"><p style="margin-top:0">I’m <b>Anujkrishna Kalal</b>, a 1st-semester, 1st-year student of <b>Electronics and Communication Engineering (ECE)</b> at <b>KLE Technological University</b>.</p>
+<p><i>“Jack of all trades, but master of none.”</i> That quote describes me well. I like trying many things and getting decent at all of them.</p>
+<p class="k" style="margin-bottom:0">Contact: email, LinkedIn and GitHub links coming soon.</p></div></div>
+<div class="grid" style="margin-top:14px">
+<div class="box"><h3 style="margin-top:0;color:var(--am)">Skills</h3><span class="tag">Videography</span><span class="tag">Video editing</span><span class="tag">Mastered AI tools</span></div>
+<div class="box"><h3 style="margin-top:0;color:var(--am)">Hobbies</h3><span class="tag">Gaming</span><span class="tag">Reading books</span><span class="tag">Trekking</span><span class="tag">Running</span></div>
+<div class="box"><h3 style="margin-top:0;color:var(--am)">Achievement</h3><p style="margin:0">T-2 Esports Athlete</p></div></div></section>
+
+<section id="intro"><h2>Introduction to Calculus</h2><p class="sub">Course 25EMAB101, Department of Mathematics</p>
+<div class="box"><p style="margin-top:0">Calculus is the mathematics of change and accumulation. <b>Differentiation</b> tells us how fast something changes, such as the slope of a curve or the speed of a car. <b>Integration</b> adds up tiny pieces to find totals such as area, volume and length. The <b>Fundamental Theorem of Calculus</b> connects the two: they undo each other.</p>
+<p style="margin-bottom:0">For an ECE student it is the base for signals, circuits, control systems and anything that varies with time.</p></div>
+<div class="grid" style="margin-top:14px" id="facts"></div></section>
+
+<section id="outcomes"><h2>Course outcomes</h2><p class="sub">Five chapters, each concept with an example. Tap a chapter to open it.</p><div id="chs"></div></section>
+
+<section id="programs"><h2>MATLAB programs</h2><p class="sub">30 programs. Tap a program to open its code.</p><div class="grid" id="pg"></div></section>
+
+<section id="cert"><h2>MATLAB Onramp certificate</h2><p class="sub">Completed through MathWorks</p><div class="ph cert">Your certificate image goes here</div></section>
+<footer>Anujkrishna Kalal, KLE Technological University, ECE 2026</footer>
+
+<script>
+const F=[["Course code","25EMAB101"],["Credits","4"],["L-T-P-S-O","3-1-2-2-0"],["Marks","ISA 50 + ESA 50 = 100"],["Hours","45 teaching, 15 tutorial, 30 practical"],["Exam","3 hours"]];
+document.getElementById('facts').innerHTML=F.map(f=>`<div class="box"><div class="k">${f[0]}</div>${f[1]}</div>`).join('');
+const CH=[
+["Functions and Graphs","Unit I, 7 hrs",[
+["Four ways to represent a function","f(x) = x² can be given by a formula, a table (1→1, 2→4), a graph, or in words (“square the input”)."],
+["Domain and range","f(x) = √(x−1): domain [1, ∞), range [0, ∞)."],
+["Basic classes of functions","Linear y = 2x+1; polynomial x³−2x; transcendental sin x, eˣ, ln x."],
+["Inverse of a function","f(x) = 2x+3 gives f⁻¹(x) = (x−3)/2."],
+["Transformations","y = (x−2)²+1 is y = x² shifted right 2 and up 1."],
+["Composition of functions","f(x) = x², g(x) = x+1: (f∘g)(x) = (x+1)²."],
+["Even and odd symmetry","x² is even (f(−x)=f(x)); x³ is odd (f(−x)=−f(x))."]]],
+["Limits and Derivatives","Unit I, 11 hrs",[
+["Tangent and velocity problems","If s = t², the velocity at t = 2 is the slope of the tangent: 4."],
+["Limit laws","lim(x→2) (x²+3x) = 4+6 = 10."],
+["Infinite limits and vertical asymptotes","lim(x→0⁺) 1/x = ∞, so x = 0 is a vertical asymptote."],
+["Limits at infinity and horizontal asymptotes","lim(x→∞) (2x+1)/(x+3) = 2, so y = 2 is a horizontal asymptote."],
+["Continuity","f is continuous at a if lim(x→a) f(x) = f(a). Polynomials are continuous everywhere."],
+["Derivative as a function and rate of change","d/dx (x³) = 3x²."],
+["Product and quotient rules","(x² sin x)′ = 2x sin x + x² cos x; (x/(x+1))′ = 1/(x+1)²."],
+["Chain rule","d/dx (3x+1)⁵ = 15(3x+1)⁴."],
+["Implicit differentiation","x²+y² = 25 gives dy/dx = −x/y."],
+["Exponential, log and trig derivatives","(eˣ)′ = eˣ, (ln x)′ = 1/x, (sin x)′ = cos x."]]],
+["Applications of Differentiation","Unit II, 9 hrs",[
+["Local and global maxima and minima","f(x) = x²−4x has its global minimum −4 at x = 2."],
+["First derivative test","f = x³−3x, f′ = 3x²−3. The sign goes + − + so x = −1 is a local max and x = 1 is a local min."],
+["Second derivative test","f″ = 6x. f″(1) = 6 > 0, so x = 1 is a local minimum."],
+["Optimization","Rectangle with perimeter 20: area x(10−x) is largest at x = 5, giving 25."],
+["L’Hôpital’s rule","lim(x→0) sin x / x = lim cos x / 1 = 1."],
+["Bisection method","Root of x²−2 in [1,2]: the midpoint 1.5 gives f>0, so the root is in [1,1.5]. Repeat."],
+["Newton–Raphson method","xₙ₊₁ = xₙ − f/f′. For x²−2 with x₀ = 1.5: x₁ = 1.4167."]]],
+["Integrals","Unit II, 9 hrs",[
+["Approximating areas (Riemann sums)","x² on [0,1], n = 4 right endpoints: ¼(1/16+4/16+9/16+16/16) = 0.469."],
+["Definite integrals and properties","∫₀² 3x² dx = [x³]₀² = 8."],
+["Fundamental Theorem of Calculus","d/dx ∫₀ˣ t² dt = x²."],
+["Integration formulas","∫xⁿ dx = xⁿ⁺¹/(n+1) + C, so ∫x² dx = x³/3 + C."],
+["Substitution","∫2x cos(x²) dx = sin(x²) + C (let u = x²)."],
+["Integration by parts","∫x eˣ dx = x eˣ − eˣ + C."],
+["Exponential and logarithmic integrals","∫(1/x) dx = ln|x| + C; ∫e²ˣ dx = e²ˣ/2 + C."]]],
+["Applications of Integration","Unit III, 9 hrs",[
+["Area between curves","Between y = x and y = x² on [0,1]: ∫(x−x²)dx = 1/6."],
+["Arc length","y = 2x from 0 to 1: L = ∫√(1+4) dx = √5."],
+["Area of surface of revolution","y = x, 0 to 1, about the x-axis: 2π∫x√2 dx = √2 π."],
+["Volume of revolution","y = x, 0 to 1, about the x-axis: π∫x² dx = π/3."],
+["Average value of a function","x² on [0,3]: (1/3)∫₀³ x² dx = 3."],
+["Moments and center of mass","Mass 2 at x=1 and mass 3 at x=4: x̄ = (2·1+3·4)/5 = 2.8."]]]];
+document.getElementById('chs').innerHTML=CH.map((c,i)=>`<details${i?'':' open'}><summary>Chapter ${i+1}: ${c[0]}<small>${c[1]}</small></summary><div class="cs">${c[2].map(x=>`<div class="c"><b>${x[0]}</b><code>${x[1]}</code></div>`).join('')}</div></details>`).join('');
+let P='';for(let n=1;n<=30;n++){const id=String(n).padStart(2,'0');P+=`<div class="ed"><h4>Program ${id}</h4><button type="button">Open code</button><pre>% Program ${id}: title and code will be added here.\n% Paste from your MATLAB folder.</pre></div>`}
+const pg=document.getElementById('pg');pg.innerHTML=P;
+pg.querySelectorAll('.ed button').forEach(b=>b.onclick=()=>{const e=b.parentNode;e.classList.toggle('o');b.textContent=e.classList.contains('o')?'Close code':'Open code'});
+const cv=document.getElementById('cv'),x=cv.getContext('2d');let t=0;
+function rs(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight}rs();addEventListener('resize',rs);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,R=u=>.55+.3*Math.sin(1.7*u);
+function draw(){const w=cv.width,h=cv.height;x.clearRect(0,0,w,h);
+const wide=w>700,cx=wide?w*.72:w*.5,cy=h*.5,s=Math.min(w/(wide?7:5),h/2.4),a=.55+.15*Math.sin(t*.3),p=.45,A=wide?1:.4;
+const P=(u,r,th)=>{const y=r*Math.cos(th),z=r*Math.sin(th),X=u*Math.cos(a)-z*Math.sin(a),Z=u*Math.sin(a)+z*Math.cos(a);return[cx+X*s,cy+(y*Math.cos(p)-Z*Math.sin(p))*s]};
+const L=(c,wd,al,pts)=>{x.strokeStyle=c;x.shadowColor=c;x.lineWidth=wd;x.globalAlpha=A*al;x.beginPath();pts.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.stroke()};
+x.shadowBlur=10;
+for(let u=-2;u<=2.001;u+=.25){const m=[];for(let k=0;k<=48;k++)m.push(P(u,R(u),k/48*6.2832));L('#22e3ff',1.2,.45,m)}
+for(let j=0;j<12;j++){const m=[];for(let u=-2;u<=2.001;u+=.1)m.push(P(u,R(u),j/12*6.2832+t));L('#22e3ff',1.2,.7,m)}
+L('#ffb347',1.5,.9,[P(-2.5,0,0),P(2.5,0,0)]);
+const m=[];for(let u=-2;u<=2.001;u+=.05)m.push(P(u,R(u),t));L('#ffb347',3.5,1,m);
+x.globalAlpha=1;t+=.012;if(!RM)requestAnimationFrame(draw)}draw();
+</script></body></html>
